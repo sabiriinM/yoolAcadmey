@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+@theme {
+  --font-display: "Poppins", sans-serif;
+
+    /* Palette-ka Logada */
+  --color-primary: #1D96FF;
+  --color-secondary: #23A3FF;
+  --color-base: #01304A
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
